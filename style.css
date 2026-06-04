@@ -1,0 +1,42 @@
+@media screen {
+    .navbar {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .container-fluid {
+        font-family: "IBM Plex Sans";
+    }
+    .btn-primary {
+        border-color: black;
+        background-color: black;
+        border-radius: 20px;
+    }
+    .btn:hover {
+        background-color: white;
+        color: black;
+        border-color: black;
+    }
+    .search-bar::selection {
+        box-shadow: black;
+    }
+    .navbar-nav {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+    }
+
+    .carousel-inner,
+    .carousel-item {
+        height: 80vh;
+    }
+    .carousel-item img {
+        width: 100%;
+        height: 80vh;
+        object-fit: cover;
+    }
+    .bgChange {
+        background-color: brown !important;
+        color: white !important;
+    }
+}
